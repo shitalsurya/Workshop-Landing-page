@@ -1,87 +1,123 @@
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
-import { CheckCircle2, ArrowRight } from "lucide-react";
+import { ArrowRight, Award } from "lucide-react";
 
 export function LearnFromExpert() {
+  const stats = [
+    { value: "11+ Years", label: "of IT Industry Experience" },
+    { value: "40+", label: "MNC Interviews Conducted" },
+    { value: "2 Apps", label: "Published on Play Store" },
+    { value: "MindMap", label: "Career Compass Platform Built & Launched" },
+  ];
+
+  const tags = [
+    "MNC Industry Guidance",
+    "Hands-on Learning",
+    "Internship Prep",
+  ];
+
   return (
     <section className="py-24 px-4">
       <div className="max-w-6xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="text-center mb-16"
+        >
+          <div className="inline-block px-3 py-1 bg-indigo-50 text-indigo-600 rounded-full text-xs font-bold mb-4 border border-indigo-100 uppercase tracking-widest">
+            MEET YOUR MENTOR
+          </div>
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900">
+            Learn from a real industry expert
+          </h2>
+        </motion.div>
+
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-          
-          <motion.div 
+          {/* Left: Image */}
+          <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="w-full lg:w-1/2"
+            className="w-full lg:w-2/5"
           >
-            <div className="relative rounded-3xl overflow-hidden aspect-[3/4] max-w-md mx-auto shadow-2xl bg-indigo-50 border border-indigo-100">
-              <img 
-                src="/mentor.png" 
-                alt="Mentor" 
+            <div className="relative rounded-3xl overflow-hidden aspect-[3/4] max-w-sm mx-auto shadow-2xl bg-gradient-to-br from-indigo-100 to-purple-100 border border-indigo-100 flex items-center justify-center">
+              <img
+                src="/mentor.png"
+                alt="Shital Suryavanshi"
                 className="w-full h-full object-cover"
+                onError={(e) => {
+                  (e.target as HTMLImageElement).style.display = "none";
+                }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent flex items-end p-6">
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/70 to-transparent flex items-end p-6">
                 <div className="text-white">
-                  <h3 className="text-2xl font-bold">Alex Rivera</h3>
-                  <p className="text-indigo-200">Senior App Developer</p>
+                  <h3 className="text-2xl font-bold">Shital Suryavanshi</h3>
+                  <p className="text-indigo-200 text-sm mt-1">
+                    Founder @ AestheTech Solutions
+                  </p>
                 </div>
               </div>
             </div>
           </motion.div>
 
-          <motion.div 
+          {/* Right: Details */}
+          <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="w-full lg:w-1/2"
+            className="w-full lg:w-3/5"
           >
-            <div className="inline-block px-3 py-1 bg-indigo-50 text-indigo-600 rounded-full text-sm font-semibold mb-6">
-              Meet Your Instructor
-            </div>
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-6 leading-tight">
-              Learn from a Real Industry Expert
-            </h2>
-            <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-              Stop learning from outdated courses. Learn the exact modern stack and workflows used at top product startups. Alex has built apps used by millions and knows exactly what hiring managers are looking for.
+            <h3 className="text-2xl font-bold text-slate-900 mb-1">
+              Shital Suryavanshi
+            </h3>
+            <p className="text-indigo-600 font-medium mb-6">
+              Founder @ AestheTech Solutions · Software Developer & Mentor
             </p>
 
-            <div className="flex flex-wrap gap-3 mb-10">
-              <div className="px-4 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm font-medium text-slate-700 flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-indigo-500" />
-                5+ Years Experience
-              </div>
-              <div className="px-4 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm font-medium text-slate-700 flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-indigo-500" />
-                50+ Real Projects
-              </div>
-              <div className="px-4 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm font-medium text-slate-700 flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-indigo-500" />
-                Worked at Product Startups
-              </div>
+            <p className="text-lg text-slate-600 mb-8 leading-relaxed">
+              11+ years of real MNC-level IT industry experience across web apps, mobile apps, UI/UX, and product development — helping students build projects that actually get them hired.
+            </p>
+
+            {/* Tags */}
+            <div className="flex flex-wrap gap-2 mb-8">
+              {tags.map((tag, i) => (
+                <span
+                  key={i}
+                  className="px-3 py-1.5 bg-indigo-50 text-indigo-700 border border-indigo-100 rounded-full text-sm font-medium flex items-center gap-1.5"
+                >
+                  <Award className="w-3.5 h-3.5" />
+                  {tag}
+                </span>
+              ))}
             </div>
 
+            {/* Stats grid */}
             <div className="grid grid-cols-2 gap-4 mb-10">
-               <div className="p-4 rounded-xl bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-100">
-                  <div className="text-2xl font-bold text-indigo-700 mb-1">10k+</div>
-                  <div className="text-sm text-slate-600 font-medium">Students Mentored</div>
-               </div>
-               <div className="p-4 rounded-xl bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-100">
-                  <div className="text-2xl font-bold text-indigo-700 mb-1">100%</div>
-                  <div className="text-sm text-slate-600 font-medium">Practical Focus</div>
-               </div>
+              {stats.map((stat, i) => (
+                <div
+                  key={i}
+                  className="p-4 rounded-xl bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-100"
+                >
+                  <div className="text-xl font-bold text-indigo-700 mb-1">
+                    {stat.value}
+                  </div>
+                  <div className="text-sm text-slate-600 font-medium leading-snug">
+                    {stat.label}
+                  </div>
+                </div>
+              ))}
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="h-14 px-8 rounded-xl bg-indigo-600 hover:bg-indigo-700 shadow-lg shadow-indigo-200">
-                Register Free Now
-                <ArrowRight className="ml-2 w-5 h-5" />
-              </Button>
-              <Button size="lg" variant="outline" className="h-14 px-8 rounded-xl border-2 hover:bg-slate-50">
-                Join WhatsApp Group
-              </Button>
-            </div>
+            <Button
+              size="lg"
+              data-testid="button-register-mentor"
+              className="h-14 px-8 rounded-xl bg-indigo-600 hover:bg-indigo-700 shadow-lg shadow-indigo-200"
+            >
+              Register Free Now
+              <ArrowRight className="ml-2 w-5 h-5" />
+            </Button>
           </motion.div>
-
         </div>
       </div>
     </section>

@@ -1,0 +1,234 @@
+Fix the landing page content and section structure using the EXACT text below.
+
+IMPORTANT:
+- DO NOT rewrite, refine, paraphrase, shorten, or improve any text
+- USE THE EXACT WORDING provided below
+- Preserve capitalization exactly
+- Preserve punctuation exactly
+- Preserve section order exactly
+- Remove any AI-generated replacement copy currently present
+- Replace all incorrect content with the exact text below
+
+--------------------------------------------------
+
+REMOVE NAVBAR COMPLETELY
+
+Keep ONLY:
+- Sticky urgency bar
+- Main landing page sections
+
+--------------------------------------------------
+
+STICKY URGENCY BAR
+
+Use:
+🚀 FREE LIVE WORKSHOP
+Limited Seats
+Live App Build in 20 Minutes
+CTA: Register Free
+
+Keep it sticky on scroll.
+
+--------------------------------------------------
+
+HERO SECTION
+
+Top badges:
+FREE LIVE WORKSHOP
+BEGINNER FRIENDLY
+LIVE ONLINE
+
+Main heading:
+Get Hired
+Faster
+— with Real Projects,
+Not Just
+Resumes
+
+Subheading:
+Discover how modern apps are built, what skills actually matter in 2026, and how students can turn projects into internships and opportunities.
+
+Info pills:
+Coming Soon
+7:00 PM IST
+Seats Filling Fast
+
+Feature pills:
+Understand how modern apps are built
+
+Watch a live app built in just 20 minutes
+
+Roadmap to projects, internships & tech careers
+
+Live Q&A with real industry guidance
+
+No coding experience required
+
+Buttons:
+Register Free Now
+Join WhatsApp Group
+
+--------------------------------------------------
+
+SECTION LABEL:
+WORKSHOP FLOW
+
+Section heading:
+What happens in the workshop
+
+Timeline cards:
+
+0–5 min
+Introduction + Industry Reality
+
+5–20 min
+Understanding the App Development World
+
+20–45 min
+⭐ HIGHLIGHT
+Live App Build Demo
+Watch a real app built in front of you
+
+45–55 min
+Career Roadmap + Live Q&A
+
+--------------------------------------------------
+
+SECTION LABEL:
+CURRICULUM
+
+Section heading:
+What you'll learn
+
+Cards:
+Understand how modern apps are built
+
+Watch a live app built in just 20 minutes
+
+Roadmap to projects, internships & tech careers
+
+Live Q&A with real industry guidance
+
+No coding experience required
+
+--------------------------------------------------
+
+SECTION LABEL:
+AUDIENCE
+
+Section heading:
+Who should attend
+
+Cards:
+Engineering Students
+
+Freshers
+
+CS / IT Students
+
+Internship Seekers
+
+Students With No Projects
+
+--------------------------------------------------
+
+SECTION LABEL:
+BONUSES
+
+Section heading:
+Free resources included
+
+Cards:
+Project Ideas PDF
+
+Resume Tips
+
+LinkedIn Strategy
+
+Internship Roadmap
+
+IMPORTANT:
+Keep this section near the END of the page.
+
+--------------------------------------------------
+
+SECTION LABEL:
+FAQ
+
+Section heading:
+Questions, answered.
+
+Accordion items:
+Is this beginner friendly?
+
+Is coding experience required?
+
+Is it free?
+
+Will there be live Q&A?
+
+Will recording be available?
+
+--------------------------------------------------
+
+SECTION LABEL:
+MEET YOUR MENTOR
+
+Section heading:
+Learn from a real industry expert
+
+Mentor title:
+Shital Suryavanshi — Founder of AestheTech Solutions
+
+Mentor details:
+Shital Suryavanshi
+
+Founder @ AestheTech Solutions · Software Developer & Mentor
+
+11+ years of real MNC-level IT industry experience across web apps, mobile apps, UI/UX, and product development — helping students build projects that actually get them hired.
+
+Stats cards:
+11+ Years of IT Industry Experience
+
+Conducted 40+ MNC Interviews
+
+Published 2 Apps on Play Store
+
+Built & Launched MindMap Career Compass Platform
+
+Small tags:
+MNC Industry Guidance
+
+Hands-on Learning
+
+Internship Prep
+
+Button:
+Register Free Now
+
+--------------------------------------------------
+
+DESIGN REQUIREMENTS
+
+Keep the SAME premium minimal visual style already created:
+- Soft gradients
+- Rounded cards
+- Thin borders
+- Modern typography
+- Spacious layout
+- Light premium background
+- Smooth animations
+- Startup-style UI
+- Mobile responsive
+
+DO NOT:
+- Add new sections
+- Add fake testimonials
+- Add pricing
+- Add extra marketing text
+- Add unnecessary footer content
+- Change wording
+- Replace section labels
+
+IMPORTANT:
+The landing page should visually look very close to the provided reference screenshots while using the EXACT text above.

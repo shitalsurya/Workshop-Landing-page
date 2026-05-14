@@ -13,16 +13,21 @@ export function WhatYouLearn() {
   return (
     <section className="py-24 px-4">
       <div className="max-w-5xl mx-auto">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900">What You'll Learn</h2>
+          <div className="inline-block px-3 py-1 bg-purple-50 text-purple-600 rounded-full text-xs font-bold mb-4 border border-purple-100 uppercase tracking-widest">
+            CURRICULUM
+          </div>
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900">
+            What you'll learn
+          </h2>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {items.map((item, index) => (
             <motion.div
               key={index}
@@ -32,9 +37,7 @@ export function WhatYouLearn() {
               transition={{ delay: index * 0.1 }}
               whileHover={{ y: -5 }}
               className={`p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-start gap-4 ${
-                index === 4 ? 'lg:col-span-2 lg:mx-auto lg:w-1/2' : ''
-              } ${
-                index === 3 && items.length === 5 ? 'lg:col-start-2 lg:col-span-2 lg:mx-auto lg:w-1/2 lg:transform lg:-translate-x-[55%]' : '' // layout adjustment for odd items
+                index === 4 ? "lg:col-start-2" : ""
               }`}
             >
               <div className="flex-shrink-0 w-10 h-10 rounded-full bg-indigo-50 flex items-center justify-center text-indigo-600">
