@@ -1,0 +1,100 @@
+Update the landing page branding to properly integrate the AestheTech Solutions identity across the page.
+
+IMPORTANT:
+- Use the uploaded AestheTech Solutions logo image
+- Maintain the same premium minimal aesthetic already present
+- Do NOT make branding feel corporate or heavy
+- Branding should feel modern, subtle, and startup-like
+
+--------------------------------------------------
+
+HERO SECTION BRANDING UPDATE
+
+Add the AestheTech Solutions logo at the TOP of the hero section.
+
+Placement:
+- Centered above the top badges
+OR
+- Slightly above the main headline area
+
+Preferred layout:
+[Logo]
+FREE LIVE WORKSHOP · BEGINNER FRIENDLY · LIVE ONLINE
+
+Requirements:
+- Logo should feel premium and lightweight
+- Use proper spacing around the logo
+- Do not make the logo excessively large
+- Add subtle fade-in animation
+- Maintain visual balance with hero typography
+- Ensure responsiveness on mobile
+
+Recommended sizing:
+- Desktop: medium size
+- Mobile: slightly smaller and optimized
+
+Add small supporting brand text below logo:
+“AestheTech Solutions Presents”
+
+Style:
+- Small uppercase or subtle premium typography
+- Light opacity
+- Modern startup aesthetic
+
+--------------------------------------------------
+
+FOOTER UPDATE
+
+Create a clean minimal footer containing:
+
+- AestheTech Solutions logo
+- Small one-line brand description:
+  “Helping students build real-world tech skills through practical learning.”
+
+- Footer links:
+  - Workshop
+  - WhatsApp Community
+  - Contact
+
+- Small copyright text:
+  “© 2026 AestheTech Solutions. All rights reserved.”
+
+Footer Design:
+- Minimal
+- Light background or subtle gradient
+- Thin top border
+- Spacious padding
+- Centered layout
+- Modern startup feel
+
+--------------------------------------------------
+
+VISUAL CONSISTENCY
+
+Ensure:
+- Logo colors blend naturally with existing gradients
+- Footer styling matches hero aesthetic
+- Branding feels integrated, not pasted
+- Mobile responsiveness remains excellent
+
+--------------------------------------------------
+
+ANIMATION REQUIREMENTS
+
+Add:
+- Smooth fade-in for logo
+- Subtle hover effect on footer links
+- Gentle glow behind CTA buttons near footer
+
+--------------------------------------------------
+
+IMPORTANT
+
+Do NOT:
+- Add heavy corporate branding
+- Add dark bulky footer
+- Add unnecessary navigation
+- Change existing landing page structure
+- Change existing section text
+
+The branding should enhance trust while preserving the clean premium workshop aesthetic.

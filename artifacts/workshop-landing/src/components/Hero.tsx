@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
-import { ArrowRight, Clock, MapPin, Users, Lightbulb, MonitorPlay, Map, MessageSquare, Zap } from "lucide-react";
+import { ArrowRight, Clock, Users, Lightbulb, MonitorPlay, Map, MessageSquare, Zap } from "lucide-react";
+import { AestheTechLogo } from "./AestheTechLogo";
 
 export function Hero() {
   const featurePills = [
@@ -12,7 +13,8 @@ export function Hero() {
   ];
 
   return (
-    <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden flex flex-col items-center justify-center text-center px-4">
+    <section className="relative pt-28 pb-20 md:pt-40 md:pb-32 overflow-hidden flex flex-col items-center justify-center text-center px-4">
+      {/* Background blurs */}
       <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-indigo-200/50 rounded-full blur-3xl -z-10 mix-blend-multiply opacity-70 pointer-events-none" />
       <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-purple-200/50 rounded-full blur-3xl -z-10 mix-blend-multiply opacity-70 pointer-events-none" />
 
@@ -22,6 +24,19 @@ export function Hero() {
         transition={{ duration: 0.6 }}
         className="max-w-4xl mx-auto flex flex-col items-center"
       >
+        {/* Brand logo + presenter line */}
+        <motion.div
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="flex flex-col items-center gap-2 mb-10"
+        >
+          <AestheTechLogo size="md" />
+          <span className="text-[11px] uppercase tracking-[0.22em] text-slate-400 font-semibold">
+            AestheTech Solutions Presents
+          </span>
+        </motion.div>
+
         {/* Top badges */}
         <div className="flex flex-wrap items-center justify-center gap-3 mb-8">
           <div className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold border border-indigo-200 uppercase tracking-wide">

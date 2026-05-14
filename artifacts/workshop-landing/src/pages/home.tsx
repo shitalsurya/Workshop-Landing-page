@@ -6,6 +6,7 @@ import { WhoShouldAttend } from "@/components/WhoShouldAttend";
 import { LearnFromExpert } from "@/components/LearnFromExpert";
 import { FAQ } from "@/components/FAQ";
 import { FreeResources } from "@/components/FreeResources";
+import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
         <FAQ />
         <FreeResources />
       </main>
+      <Footer />
     </div>
   );
 }
