@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "w58sxRDlD-L2cXL47HRD6"
+uri = "file://artifacts/workshop-landing/public/mentor.png"
+type = "image"
+title = "Mentor portrait photo"

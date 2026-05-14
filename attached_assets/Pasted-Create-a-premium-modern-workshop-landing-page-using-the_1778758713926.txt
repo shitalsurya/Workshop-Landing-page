@@ -1,0 +1,224 @@
+Create a premium modern workshop landing page using the EXACT content structure, section ordering, and wording style from the provided reference screenshots.
+
+IMPORTANT:
+- DO NOT invent new sections
+- DO NOT add extra marketing copy
+- DO NOT create generic AI-generated content
+- STRICTLY follow the structure and content style visible in the screenshots
+- Use the SAME minimal premium aesthetic from the screenshots
+- Keep the page clean, airy, and modern
+
+PRIMARY CHANGE:
+- REMOVE the navbar completely
+- ADD a sticky urgency bar at the very top
+
+--------------------------------------------------
+
+STICKY URGENCY BAR (NEW)
+
+Create a fixed sticky announcement bar at the top of the page.
+
+Content:
+- 🚀 FREE LIVE WORKSHOP
+- Limited Seats
+- Live App Build in 20 Minutes
+- CTA Button: Register Free
+
+Style:
+- Premium gradient background
+- Slight blur/glassmorphism
+- Soft glow effect
+- Small pulsing indicator
+- Sticky on scroll
+- Mobile responsive
+- Compact height
+- Modern startup feel
+
+--------------------------------------------------
+
+USE THE EXACT SECTIONS FROM THE REFERENCE SCREENSHOTS:
+
+SECTION ORDER:
+
+1. HERO SECTION
+2. WHAT HAPPENS IN THE WORKSHOP
+3. WHAT YOU’LL LEARN
+4. WHO SHOULD ATTEND
+5. LEARN FROM A REAL INDUSTRY EXPERT
+6. FREE RESOURCES INCLUDED (KEEP THIS AT THE END)
+
+DO NOT ADD:
+- Testimonials
+- FAQ
+- Large footer
+- Pricing section
+- Extra sections
+- Social proof sections
+- Any new AI-generated marketing sections
+
+--------------------------------------------------
+
+HERO SECTION
+
+Use the same layout style from the screenshot:
+- Small top badges
+- Large centered headline
+- Gradient-highlighted words
+- Minimal supporting text
+- Small pill feature badges
+- Dual CTA buttons
+
+Content style should remain VERY close to screenshot.
+
+Visual style:
+- Large modern typography
+- Light premium background
+- Subtle gradients
+- Soft floating background blur effects
+- Minimal but premium
+
+Buttons:
+- Register Free Now
+- Join WhatsApp Group
+
+--------------------------------------------------
+
+SECTION: WHAT HAPPENS IN THE WORKSHOP
+
+Create the same card-based timeline grid layout.
+
+Cards:
+- 0–5 min → Introduction + Industry Reality
+- 5–20 min → Understanding the App Development World
+- 20–45 min → Live App Build Demo
+  - Highlight this card strongly
+  - Add “CORE SESSION” badge
+- 45–60 min → Career Roadmap + Live Q&A
+
+Maintain the exact clean card aesthetic:
+- Rounded corners
+- Light borders
+- Soft gradients
+- Minimal icons
+- Clean typography
+
+--------------------------------------------------
+
+SECTION: WHAT YOU’LL LEARN
+
+Use the same minimal boxed card layout.
+
+Items:
+- Understand how modern apps are built
+- Watch a live app built in just 20 minutes
+- Roadmap to projects, internships & tech careers
+- Live Q&A with real industry guidance
+- No coding experience required
+
+Keep:
+- Same spacing
+- Same card proportions
+- Same lightweight aesthetic
+
+--------------------------------------------------
+
+SECTION: WHO SHOULD ATTEND
+
+Use small icon cards exactly like screenshot style.
+
+Items:
+- Engineering Students
+- Freshers
+- CS / IT Students
+- Internship Seekers
+- Students With No Projects
+
+Design:
+- Minimal square cards
+- Thin borders
+- Soft shadows
+- Centered icons
+- Small clean labels
+
+--------------------------------------------------
+
+SECTION: LEARN FROM A REAL INDUSTRY EXPERT
+
+Create same two-column layout:
+- Left side image
+- Right side mentor details
+
+Use EXACT style from screenshot:
+- Minimal bio
+- Rounded cards
+- Experience highlight pills
+- Small stats/info cards
+- CTA buttons below
+
+Buttons:
+- Register Free Now
+- Join WhatsApp Group
+
+Maintain:
+- Premium simplicity
+- Light gradients
+- Modern startup feel
+
+--------------------------------------------------
+
+SECTION: FREE RESOURCES INCLUDED
+
+IMPORTANT:
+KEEP THIS AS THE FINAL SECTION OF THE PAGE.
+
+Use same small resource card layout.
+
+Cards:
+- Project Ideas PDF
+- Resume Tips
+- LinkedIn Strategy
+- Internship Roadmap
+
+Design:
+- Small centered cards
+- Minimal icons
+- Light border
+- Equal spacing
+- Clean typography
+
+--------------------------------------------------
+
+DESIGN REQUIREMENTS
+
+Overall design should match screenshot aesthetic exactly:
+- Soft white/light gray background
+- Light blue/purple gradients
+- Rounded cards
+- Thin borders
+- Minimal shadows
+- Spacious layout
+- Premium typography
+- Smooth scroll animations
+- Modern startup UI
+- Mobile-first responsive
+
+Typography:
+- Large bold hero text
+- Gradient-highlighted words
+- Minimal supporting text
+- Clean spacing
+
+Animations:
+- Subtle fade-up on scroll
+- Gentle hover animations
+- Soft glowing CTA buttons
+- Floating background blur effects
+
+Tech Stack:
+- React
+- TailwindCSS
+- Framer Motion
+- Lucide React Icons
+
+IMPORTANT:
+The final result should look almost identical in structure and visual hierarchy to the provided screenshots — just enhanced with smoother animations and a sticky urg
