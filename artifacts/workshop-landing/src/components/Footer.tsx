@@ -1,10 +1,14 @@
 import { motion } from "framer-motion";
 import { AestheTechLogo } from "./AestheTechLogo";
 
+const REGISTER_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLSdEzq_AcVMlEHh2OjnMIsNHSLNsJFy52AU7CfH1yNsLQx1RWQ/viewform?usp=sharing&ouid=111217648112192101164";
+const WHATSAPP_URL = "https://chat.whatsapp.com/LOThEmmbfH49ZCVB2wEeAF";
+
 export function Footer() {
   const links = [
-    { label: "Workshop", href: "#" },
-    { label: "WhatsApp Community", href: "#" },
+    { label: "Workshop", href: REGISTER_URL },
+    { label: "WhatsApp Community", href: WHATSAPP_URL },
     { label: "Contact", href: "#" },
   ];
 
@@ -41,6 +45,8 @@ export function Footer() {
             <a
               key={link.label}
               href={link.href}
+              target="_blank"
+              rel="noopener noreferrer"
               data-testid={`footer-link-${link.label.toLowerCase().replace(/\s+/g, "-")}`}
               className="text-sm text-slate-500 hover:text-indigo-600 transition-colors font-medium"
             >

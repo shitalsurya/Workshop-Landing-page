@@ -2,6 +2,9 @@ import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import { ArrowRight, Award } from "lucide-react";
 
+const REGISTER_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLSdEzq_AcVMlEHh2OjnMIsNHSLNsJFy52AU7CfH1yNsLQx1RWQ/viewform?usp=sharing&ouid=111217648112192101164";
+
 export function LearnFromExpert() {
   const stats = [
     { value: "11+ Years", label: "of IT Industry Experience" },
@@ -10,11 +13,7 @@ export function LearnFromExpert() {
     { value: "MindMap", label: "Career Compass Platform Built & Launched" },
   ];
 
-  const tags = [
-    "MNC Industry Guidance",
-    "Hands-on Learning",
-    "Internship Prep",
-  ];
+  const tags = ["MNC Industry Guidance", "Hands-on Learning", "Internship Prep"];
 
   return (
     <section className="py-24 px-4">
@@ -34,23 +33,21 @@ export function LearnFromExpert() {
         </motion.div>
 
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-          {/* Left: Image */}
+          {/* Left: Photo */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="w-full lg:w-2/5"
+            className="w-full lg:w-2/5 flex-shrink-0"
           >
-            <div className="relative rounded-3xl overflow-hidden aspect-[3/4] max-w-sm mx-auto shadow-2xl bg-gradient-to-br from-indigo-100 to-purple-100 border border-indigo-100 flex items-center justify-center">
+            <div className="relative rounded-3xl overflow-hidden max-w-sm mx-auto shadow-2xl border border-indigo-100">
               <img
-                src="/mentor.png"
-                alt="Shital Suryavanshi"
-                className="w-full h-full object-cover"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).style.display = "none";
-                }}
+                src="/mentor-shital.jpg"
+                alt="Shital Suryavanshi — Founder of AestheTech Solutions"
+                className="w-full h-full object-cover object-top"
+                loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/70 to-transparent flex items-end p-6">
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/65 via-transparent to-transparent flex items-end p-6">
                 <div className="text-white">
                   <h3 className="text-2xl font-bold">Shital Suryavanshi</h3>
                   <p className="text-indigo-200 text-sm mt-1">
@@ -109,14 +106,16 @@ export function LearnFromExpert() {
               ))}
             </div>
 
-            <Button
-              size="lg"
-              data-testid="button-register-mentor"
-              className="h-14 px-8 rounded-xl bg-indigo-600 hover:bg-indigo-700 shadow-lg shadow-indigo-200"
-            >
-              Register Free Now
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
+            <a href={REGISTER_URL} target="_blank" rel="noopener noreferrer">
+              <Button
+                size="lg"
+                data-testid="button-register-mentor"
+                className="h-14 px-8 rounded-xl bg-indigo-600 hover:bg-indigo-700 hover:scale-[1.03] active:scale-100 transition-all shadow-lg shadow-indigo-200 hover:shadow-indigo-300"
+              >
+                Register Free Now
+                <ArrowRight className="ml-2 w-5 h-5" />
+              </Button>
+            </a>
           </motion.div>
         </div>
       </div>

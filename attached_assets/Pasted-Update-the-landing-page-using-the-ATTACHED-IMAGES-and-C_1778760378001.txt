@@ -1,0 +1,118 @@
+Update the landing page using the ATTACHED IMAGES and CTA URLs.
+
+IMPORTANT:
+- Use the FIRST uploaded image as the official AestheTech Solutions brand logo
+- Use the SECOND uploaded image as the mentor/profile image for Shital Suryavanshi
+- Preserve the existing premium startup-style design
+- Maintain responsiveness and clean spacing
+- Do NOT distort or crop images badly
+- Ensure images look sharp on both desktop and mobile
+
+--------------------------------------------------
+
+LOGO IMAGE UPDATE
+
+Use the first attached image as:
+- Main hero logo
+- Footer logo
+
+Hero Placement:
+- Centered above the hero badges
+- Add subtle fade-in animation
+- Keep sizing balanced and premium
+- Do not overpower headline
+
+Add small text below logo:
+“AestheTech Solutions Presents”
+
+Footer:
+- Reuse same logo
+- Keep footer minimal and clean
+
+--------------------------------------------------
+
+MENTOR IMAGE UPDATE
+
+Use the second attached image in:
+SECTION:
+“Learn from a real industry expert”
+
+Requirements:
+- Use the uploaded image instead of placeholder/avatar
+- Maintain premium mentor card layout
+- Image should have:
+  - Rounded corners
+  - Proper aspect ratio
+  - Soft shadow
+  - Professional appearance
+- Ensure face remains clearly visible
+- Mobile responsive alignment
+
+--------------------------------------------------
+
+REGISTER CTA BUTTON URL
+
+Update ALL:
+- “Register Free Now”
+- “Register Free”
+- Sticky bar CTA buttons
+
+Use this exact URL:
+
+https://docs.google.com/forms/d/e/1FAIpQLSdEzq_AcVMlEHh2OjnMIsNHSLNsJFy52AU7CfH1yNsLQx1RWQ/viewform?usp=sharing&ouid=111217648112192101164
+
+Requirements:
+- Open in new tab
+- Add proper hover state
+- Keep current button styling
+
+--------------------------------------------------
+
+WHATSAPP CTA BUTTON URL
+
+Update ALL:
+- “Join WhatsApp Group”
+- “WhatsApp Community”
+
+Use this exact URL:
+
+https://chat.whatsapp.com/LOThEmmbfH49ZCVB2wEeAF
+
+Requirements:
+- Open in new tab
+- Preserve existing WhatsApp-style CTA design
+- Add subtle hover animation
+
+--------------------------------------------------
+
+BUTTON INTERACTION IMPROVEMENTS
+
+Enhance CTA buttons with:
+- Soft glow hover effect
+- Smooth scaling animation
+- Slight gradient shimmer
+- Better mobile tap feedback
+
+--------------------------------------------------
+
+IMAGE OPTIMIZATION
+
+Ensure:
+- Images are optimized for performance
+- No layout shifts
+- Proper lazy loading where appropriate
+- Responsive sizing
+- Retina-friendly rendering
+
+--------------------------------------------------
+
+IMPORTANT
+
+Do NOT:
+- Change existing content text
+- Change section order
+- Add new sections
+- Replace premium minimal design
+- Add generic placeholder graphics
+
+The final page should feel like a polished modern workshop landing page with real branding and authentic mentor identity.

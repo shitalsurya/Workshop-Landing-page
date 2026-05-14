@@ -1,9 +1,9 @@
-import { useState, useEffect } from "react";
 import { Button } from "./ui/button";
 
-export function UrgencyBar() {
-  const [isVisible, setIsVisible] = useState(true);
+const REGISTER_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLSdEzq_AcVMlEHh2OjnMIsNHSLNsJFy52AU7CfH1yNsLQx1RWQ/viewform?usp=sharing&ouid=111217648112192101164";
 
+export function UrgencyBar() {
   return (
     <div className="fixed top-0 left-0 right-0 z-50 px-4 py-3 bg-gradient-to-r from-indigo-600 via-purple-600 to-violet-600 shadow-md backdrop-blur-md bg-opacity-90">
       <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-white">
@@ -18,9 +18,16 @@ export function UrgencyBar() {
           <span className="text-sm sm:text-base font-medium opacity-90 hidden md:inline-block">Limited Seats</span>
           <span className="text-sm sm:text-base font-medium">Live App Build in 20 Minutes</span>
         </div>
-        <Button variant="secondary" size="sm" className="w-full sm:w-auto font-semibold bg-white text-indigo-700 hover:bg-gray-100 hover:text-indigo-800 transition-colors">
-          Register Free
-        </Button>
+        <a href={REGISTER_URL} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+          <Button
+            variant="secondary"
+            size="sm"
+            data-testid="button-register-urgency"
+            className="w-full sm:w-auto font-semibold bg-white text-indigo-700 hover:bg-gray-100 hover:text-indigo-800 hover:scale-105 active:scale-100 transition-all"
+          >
+            Register Free
+          </Button>
+        </a>
       </div>
     </div>
   );

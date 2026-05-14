@@ -3,6 +3,10 @@ import { Button } from "./ui/button";
 import { ArrowRight, Clock, Users, Lightbulb, MonitorPlay, Map, MessageSquare, Zap } from "lucide-react";
 import { AestheTechLogo } from "./AestheTechLogo";
 
+const REGISTER_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLSdEzq_AcVMlEHh2OjnMIsNHSLNsJFy52AU7CfH1yNsLQx1RWQ/viewform?usp=sharing&ouid=111217648112192101164";
+const WHATSAPP_URL = "https://chat.whatsapp.com/LOThEmmbfH49ZCVB2wEeAF";
+
 export function Hero() {
   const featurePills = [
     { text: "Understand how modern apps are built", icon: <Lightbulb className="w-4 h-4 text-indigo-500" /> },
@@ -31,8 +35,8 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="flex flex-col items-center gap-2 mb-10"
         >
-          <AestheTechLogo size="md" />
-          <span className="text-[11px] uppercase tracking-[0.22em] text-slate-400 font-semibold">
+          <AestheTechLogo size="lg" />
+          <span className="text-[11px] uppercase tracking-[0.22em] text-slate-400 font-semibold mt-1">
             AestheTech Solutions Presents
           </span>
         </motion.div>
@@ -105,22 +109,26 @@ export function Hero() {
 
         {/* CTA buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
-          <Button
-            size="lg"
-            data-testid="button-register-hero"
-            className="w-full sm:w-auto text-lg h-14 px-8 rounded-full bg-indigo-600 hover:bg-indigo-700 shadow-[0_0_30px_-5px_rgba(79,70,229,0.5)] transition-all"
-          >
-            Register Free Now
-            <ArrowRight className="ml-2 w-5 h-5" />
-          </Button>
-          <Button
-            size="lg"
-            variant="outline"
-            data-testid="button-whatsapp-hero"
-            className="w-full sm:w-auto text-lg h-14 px-8 rounded-full border-2 hover:bg-slate-50"
-          >
-            Join WhatsApp Group
-          </Button>
+          <a href={REGISTER_URL} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+            <Button
+              size="lg"
+              data-testid="button-register-hero"
+              className="w-full sm:w-auto text-lg h-14 px-8 rounded-full bg-indigo-600 hover:bg-indigo-700 hover:scale-[1.03] active:scale-100 shadow-[0_0_30px_-5px_rgba(79,70,229,0.5)] hover:shadow-[0_0_40px_-5px_rgba(79,70,229,0.7)] transition-all"
+            >
+              Register Free Now
+              <ArrowRight className="ml-2 w-5 h-5" />
+            </Button>
+          </a>
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+            <Button
+              size="lg"
+              variant="outline"
+              data-testid="button-whatsapp-hero"
+              className="w-full sm:w-auto text-lg h-14 px-8 rounded-full border-2 hover:bg-slate-50 hover:scale-[1.03] active:scale-100 transition-all"
+            >
+              Join WhatsApp Group
+            </Button>
+          </a>
         </div>
       </motion.div>
     </section>
